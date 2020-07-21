@@ -17,6 +17,10 @@
 
  java -Dfile.encoding=UTF-8 -jar /e/gateWaySpcace/gtauth/out/artifacts/gtauth_jar/gtauth.jar
 
+文件映射
+docker run --name gateway9098 -v /home/zixiu/gateway9098/logs:/logs -p 9088:9088 -d gateway9098
+
+
 
  java -Dfile.encoding=UTF-8 -jar gtauth.jar
 
